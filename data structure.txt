@@ -68,7 +68,7 @@ perfect binary tree : this should must have 2 children except leaf node
 
 traversal techniques :time complexity O(n)
 
-in order : root at middle
+in order : root at middle(it will give sorted order in bst)
 preorder : root at start
 post order root at end
 
